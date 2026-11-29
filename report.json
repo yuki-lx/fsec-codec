@@ -1,0 +1,56 @@
+[
+ {
+  "name": "unit-suite",
+  "status": "PASS",
+  "detail": "33 tests, 0 fail, 0 err",
+  "seconds": 12.077
+ },
+ {
+  "name": "vectors-byte-exact",
+  "status": "PASS",
+  "detail": "8/8 ok []",
+  "seconds": 4.66
+ },
+ {
+  "name": "error-codes",
+  "status": "PASS",
+  "detail": "35 cases []",
+  "seconds": 2.457
+ },
+ {
+  "name": "roundtrip-matrix",
+  "status": "PASS",
+  "detail": "28 组 (4 comp × 7 载荷)",
+  "seconds": 1.438
+ },
+ {
+  "name": "determinism",
+  "status": "PASS",
+  "detail": "固定 nonce 下加密可复现 + 解密 3 次一致",
+  "seconds": 0.148
+ },
+ {
+  "name": "fresh-process-decode",
+  "status": "PASS",
+  "detail": "exit=0",
+  "seconds": 0.454
+ },
+ {
+  "name": "independent-impl",
+  "status": "PASS",
+  "detail": "vectors 8/8, errors 35/35",
+  "seconds": 7.099
+ },
+ {
+  "name": "fuzz",
+  "status": "PASS",
+  "detail": "RESULT: PASS",
+  "seconds": 7.154
+ },
+ {
+  "name": "every-byte-authenticated",
+  "status": "PASS",
+  "detail": "226 mutations, 0 未检出",
+  "seconds": 1.784
+ }
+]
